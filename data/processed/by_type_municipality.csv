@@ -1,0 +1,356 @@
+type,municipality,businesses,no_website
+Accounting and tax services,UNINCORPORATED MIAMI-DADE,724,281
+Accounting and tax services,MIAMI,519,215
+Accounting and tax services,CORAL GABLES,211,83
+Accounting and tax services,HIALEAH,165,88
+Accounting and tax services,DORAL,160,51
+Accounting and tax services,MIAMI LAKES,79,34
+Accounting and tax services,NORTH MIAMI,56,24
+Accounting and tax services,MIAMI BEACH,54,17
+Accounting and tax services,NORTH MIAMI BEACH,51,21
+Accounting and tax services,MIAMI GARDENS,45,23
+Accounting and tax services,AVENTURA,30,16
+Accounting and tax services,PALMETTO BAY,27,10
+Accounting and tax services,SWEETWATER,26,14
+Accounting and tax services,SOUTH MIAMI,25,8
+Accounting and tax services,MEDLEY,17,8
+Accounting and tax services,HOMESTEAD,17,10
+Accounting and tax services,HIALEAH GARDENS,14,11
+Accounting and tax services,MIAMI SHORES,11,2
+Accounting and tax services,CUTLER BAY,11,5
+Accounting and tax services,PINECREST,10,4
+Accounting and tax services,WEST MIAMI,7,5
+Accounting and tax services,KEY BISCAYNE,6,2
+Accounting and tax services,VIRGINIA GARDENS,5,2
+Accounting and tax services,MIAMI SPRINGS,5,4
+Accounting and tax services,FLORIDA CITY,5,2
+Auto repair and dealers,UNINCORPORATED MIAMI-DADE,2919,1232
+Auto repair and dealers,MIAMI,1134,524
+Auto repair and dealers,HIALEAH,846,457
+Auto repair and dealers,MEDLEY,406,183
+Auto repair and dealers,DORAL,392,124
+Auto repair and dealers,OPA-LOCKA,314,174
+Auto repair and dealers,HIALEAH GARDENS,228,139
+Auto repair and dealers,MIAMI GARDENS,227,74
+Auto repair and dealers,NORTH MIAMI,152,59
+Auto repair and dealers,NORTH MIAMI BEACH,134,51
+Auto repair and dealers,HOMESTEAD,112,48
+Auto repair and dealers,MIAMI BEACH,90,35
+Auto repair and dealers,SWEETWATER,77,28
+Auto repair and dealers,PALMETTO BAY,62,20
+Auto repair and dealers,CORAL GABLES,52,17
+Auto repair and dealers,SOUTH MIAMI,50,18
+Auto repair and dealers,CUTLER BAY,40,18
+Auto repair and dealers,MIAMI LAKES,38,9
+Auto repair and dealers,AVENTURA,31,7
+Auto repair and dealers,FLORIDA CITY,25,17
+Auto repair and dealers,PINECREST,20,7
+Auto repair and dealers,WEST MIAMI,14,4
+Auto repair and dealers,SUNNY ISLES BEACH,11,3
+Auto repair and dealers,VIRGINIA GARDENS,6,1
+Auto repair and dealers,MIAMI SPRINGS,6,4
+Auto repair and dealers,KEY BISCAYNE,5,2
+Beauty salons and spas,UNINCORPORATED MIAMI-DADE,2979,1676
+Beauty salons and spas,MIAMI,2194,1064
+Beauty salons and spas,HIALEAH,740,512
+Beauty salons and spas,CORAL GABLES,572,246
+Beauty salons and spas,MIAMI BEACH,566,195
+Beauty salons and spas,DORAL,496,239
+Beauty salons and spas,MIAMI GARDENS,309,194
+Beauty salons and spas,NORTH MIAMI BEACH,281,150
+Beauty salons and spas,NORTH MIAMI,251,133
+Beauty salons and spas,AVENTURA,181,50
+Beauty salons and spas,SOUTH MIAMI,171,69
+Beauty salons and spas,MIAMI LAKES,171,62
+Beauty salons and spas,PALMETTO BAY,149,84
+Beauty salons and spas,SWEETWATER,130,75
+Beauty salons and spas,SUNNY ISLES BEACH,129,51
+Beauty salons and spas,HOMESTEAD,103,64
+Beauty salons and spas,CUTLER BAY,94,57
+Beauty salons and spas,HIALEAH GARDENS,86,66
+Beauty salons and spas,PINECREST,85,35
+Beauty salons and spas,WEST MIAMI,51,26
+Beauty salons and spas,MIAMI SPRINGS,51,29
+Beauty salons and spas,BAY HARBOR ISLANDS,35,10
+Beauty salons and spas,FLORIDA CITY,32,23
+Beauty salons and spas,MIAMI SHORES,28,9
+Beauty salons and spas,KEY BISCAYNE,22,12
+Beauty salons and spas,SURFSIDE,20,4
+Beauty salons and spas,NORTH BAY VILLAGE,19,8
+Beauty salons and spas,OPA-LOCKA,17,14
+Beauty salons and spas,MEDLEY,17,6
+Beauty salons and spas,VIRGINIA GARDENS,10,5
+Beauty salons and spas,BAL HARBOUR,9,3
+Beauty suppliers,UNINCORPORATED MIAMI-DADE,142,37
+Beauty suppliers,MIAMI,108,38
+Beauty suppliers,DORAL,43,7
+Beauty suppliers,HIALEAH,34,11
+Beauty suppliers,MIAMI GARDENS,29,12
+Beauty suppliers,MIAMI BEACH,25,5
+Beauty suppliers,AVENTURA,19,3
+Beauty suppliers,CORAL GABLES,16,5
+Beauty suppliers,SWEETWATER,13,2
+Beauty suppliers,NORTH MIAMI BEACH,12,5
+Beauty suppliers,HOMESTEAD,10,3
+Beauty suppliers,CUTLER BAY,9,1
+Beauty suppliers,NORTH MIAMI,8,2
+Beauty suppliers,HIALEAH GARDENS,8,3
+Beauty suppliers,MIAMI LAKES,7,1
+Beauty suppliers,MEDLEY,7,3
+Building material suppliers,UNINCORPORATED MIAMI-DADE,375,96
+Building material suppliers,HIALEAH,130,43
+Building material suppliers,MIAMI,102,30
+Building material suppliers,DORAL,98,15
+Building material suppliers,MEDLEY,67,10
+Building material suppliers,MIAMI GARDENS,25,5
+Building material suppliers,HIALEAH GARDENS,19,7
+Building material suppliers,SWEETWATER,11,2
+Building material suppliers,OPA-LOCKA,10,2
+Building material suppliers,NORTH MIAMI BEACH,9,2
+Building material suppliers,MIAMI BEACH,9,2
+Building material suppliers,NORTH MIAMI,8,2
+Building material suppliers,PINECREST,7,2
+Building material suppliers,CUTLER BAY,7,2
+Building material suppliers,FLORIDA CITY,5,1
+"Cleaning, signs and printing",UNINCORPORATED MIAMI-DADE,191,49
+"Cleaning, signs and printing",MIAMI,139,48
+"Cleaning, signs and printing",HIALEAH,64,24
+"Cleaning, signs and printing",DORAL,58,12
+"Cleaning, signs and printing",MEDLEY,28,6
+"Cleaning, signs and printing",MIAMI BEACH,23,5
+"Cleaning, signs and printing",NORTH MIAMI BEACH,18,3
+"Cleaning, signs and printing",HIALEAH GARDENS,16,5
+"Cleaning, signs and printing",NORTH MIAMI,15,7
+"Cleaning, signs and printing",MIAMI LAKES,14,5
+"Cleaning, signs and printing",MIAMI GARDENS,11,4
+"Cleaning, signs and printing",SWEETWATER,10,2
+"Cleaning, signs and printing",CORAL GABLES,10,3
+"Cleaning, signs and printing",HOMESTEAD,8,3
+"Cleaning, signs and printing",OPA-LOCKA,7,2
+"Cleaning, signs and printing",AVENTURA,6,5
+"Cleaning, signs and printing",SUNNY ISLES BEACH,5,2
+Clinics and dentists,UNINCORPORATED MIAMI-DADE,2732,1094
+Clinics and dentists,MIAMI,1306,601
+Clinics and dentists,HIALEAH,612,271
+Clinics and dentists,CORAL GABLES,434,162
+Clinics and dentists,DORAL,340,140
+Clinics and dentists,MIAMI BEACH,279,92
+Clinics and dentists,MIAMI LAKES,251,88
+Clinics and dentists,NORTH MIAMI BEACH,240,78
+Clinics and dentists,SOUTH MIAMI,233,86
+Clinics and dentists,AVENTURA,211,52
+Clinics and dentists,HOMESTEAD,175,67
+Clinics and dentists,NORTH MIAMI,146,61
+Clinics and dentists,MIAMI GARDENS,143,44
+Clinics and dentists,PALMETTO BAY,100,33
+Clinics and dentists,PINECREST,96,26
+Clinics and dentists,SWEETWATER,66,33
+Clinics and dentists,CUTLER BAY,57,18
+Clinics and dentists,BAY HARBOR ISLANDS,37,8
+Clinics and dentists,HIALEAH GARDENS,33,17
+Clinics and dentists,MIAMI SPRINGS,32,10
+Clinics and dentists,MIAMI SHORES,32,9
+Clinics and dentists,KEY BISCAYNE,29,7
+Clinics and dentists,SUNNY ISLES BEACH,25,10
+Clinics and dentists,FLORIDA CITY,21,10
+Clinics and dentists,WEST MIAMI,17,7
+Clinics and dentists,MEDLEY,15,7
+Clinics and dentists,VIRGINIA GARDENS,13,12
+Clinics and dentists,SURFSIDE,12,3
+Clinics and dentists,OPA-LOCKA,10,5
+Contractors and home services,UNINCORPORATED MIAMI-DADE,3365,1170
+Contractors and home services,MIAMI,1165,418
+Contractors and home services,HIALEAH,923,385
+Contractors and home services,DORAL,543,135
+Contractors and home services,MEDLEY,305,108
+Contractors and home services,CORAL GABLES,207,70
+Contractors and home services,MIAMI GARDENS,178,56
+Contractors and home services,MIAMI BEACH,174,48
+Contractors and home services,HIALEAH GARDENS,174,56
+Contractors and home services,NORTH MIAMI BEACH,145,36
+Contractors and home services,NORTH MIAMI,145,58
+Contractors and home services,MIAMI LAKES,124,45
+Contractors and home services,OPA-LOCKA,115,42
+Contractors and home services,HOMESTEAD,96,40
+Contractors and home services,SWEETWATER,94,32
+Contractors and home services,PALMETTO BAY,72,25
+Contractors and home services,CUTLER BAY,66,19
+Contractors and home services,AVENTURA,65,21
+Contractors and home services,PINECREST,57,17
+Contractors and home services,SOUTH MIAMI,45,11
+Contractors and home services,FLORIDA CITY,41,20
+Contractors and home services,SUNNY ISLES BEACH,34,10
+Contractors and home services,MIAMI SPRINGS,23,9
+Contractors and home services,MIAMI SHORES,22,6
+Contractors and home services,KEY BISCAYNE,20,7
+Contractors and home services,WEST MIAMI,14,6
+Contractors and home services,BAY HARBOR ISLANDS,14,2
+Contractors and home services,NORTH BAY VILLAGE,10,5
+Contractors and home services,VIRGINIA GARDENS,8,1
+Contractors and home services,BAL HARBOUR,7,2
+Engineering firms,UNINCORPORATED MIAMI-DADE,243,75
+Engineering firms,MIAMI,134,35
+Engineering firms,DORAL,103,34
+Engineering firms,CORAL GABLES,67,16
+Engineering firms,HIALEAH,36,15
+Engineering firms,MIAMI LAKES,32,7
+Engineering firms,MEDLEY,24,7
+Engineering firms,MIAMI GARDENS,13,3
+Engineering firms,MIAMI BEACH,12,2
+Engineering firms,NORTH MIAMI,11,3
+Engineering firms,SOUTH MIAMI,8,3
+Engineering firms,NORTH MIAMI BEACH,8,6
+Engineering firms,PINECREST,7,1
+Engineering firms,PALMETTO BAY,7,1
+Engineering firms,HIALEAH GARDENS,6,1
+Engineering firms,AVENTURA,6,1
+Engineering firms,VIRGINIA GARDENS,5,3
+Engineering firms,OPA-LOCKA,5,2
+Gyms and fitness,UNINCORPORATED MIAMI-DADE,837,249
+Gyms and fitness,MIAMI,634,194
+Gyms and fitness,MIAMI BEACH,210,65
+Gyms and fitness,DORAL,154,45
+Gyms and fitness,HIALEAH,116,47
+Gyms and fitness,CORAL GABLES,113,17
+Gyms and fitness,NORTH MIAMI BEACH,77,26
+Gyms and fitness,NORTH MIAMI,68,23
+Gyms and fitness,SOUTH MIAMI,51,13
+Gyms and fitness,AVENTURA,51,14
+Gyms and fitness,PALMETTO BAY,44,9
+Gyms and fitness,PINECREST,40,11
+Gyms and fitness,MIAMI GARDENS,39,14
+Gyms and fitness,SWEETWATER,38,9
+Gyms and fitness,MIAMI SHORES,29,3
+Gyms and fitness,HIALEAH GARDENS,29,15
+Gyms and fitness,SUNNY ISLES BEACH,27,7
+Gyms and fitness,MIAMI LAKES,27,7
+Gyms and fitness,HOMESTEAD,27,9
+Gyms and fitness,CUTLER BAY,23,7
+Gyms and fitness,MIAMI SPRINGS,22,8
+Gyms and fitness,KEY BISCAYNE,19,5
+Gyms and fitness,MEDLEY,16,5
+Gyms and fitness,BAY HARBOR ISLANDS,11,1
+Gyms and fitness,WEST MIAMI,10,5
+Gyms and fitness,FLORIDA CITY,10,3
+Gyms and fitness,OPA-LOCKA,9,4
+Gyms and fitness,NORTH BAY VILLAGE,7,3
+Gyms and fitness,SURFSIDE,5,1
+Insurance agencies,UNINCORPORATED MIAMI-DADE,1113,402
+Insurance agencies,MIAMI,432,155
+Insurance agencies,DORAL,263,87
+Insurance agencies,HIALEAH,193,82
+Insurance agencies,CORAL GABLES,185,61
+Insurance agencies,MIAMI LAKES,117,32
+Insurance agencies,NORTH MIAMI BEACH,59,22
+Insurance agencies,PALMETTO BAY,56,19
+Insurance agencies,NORTH MIAMI,53,15
+Insurance agencies,MIAMI GARDENS,50,21
+Insurance agencies,HOMESTEAD,45,17
+Insurance agencies,SWEETWATER,40,19
+Insurance agencies,MIAMI BEACH,34,7
+Insurance agencies,AVENTURA,30,11
+Insurance agencies,PINECREST,26,9
+Insurance agencies,HIALEAH GARDENS,26,9
+Insurance agencies,MEDLEY,25,8
+Insurance agencies,CUTLER BAY,18,8
+Insurance agencies,MIAMI SPRINGS,17,7
+Insurance agencies,SOUTH MIAMI,16,4
+Insurance agencies,MIAMI SHORES,8,2
+Insurance agencies,SUNNY ISLES BEACH,7,4
+Insurance agencies,FLORIDA CITY,7,4
+Insurance agencies,OPA-LOCKA,6,6
+Insurance agencies,VIRGINIA GARDENS,5,3
+Insurance agencies,KEY BISCAYNE,5,0
+Marketing and web agencies,MIAMI,900,232
+Marketing and web agencies,UNINCORPORATED MIAMI-DADE,434,102
+Marketing and web agencies,DORAL,184,51
+Marketing and web agencies,CORAL GABLES,153,24
+Marketing and web agencies,MIAMI BEACH,139,34
+Marketing and web agencies,AVENTURA,58,14
+Marketing and web agencies,MIAMI LAKES,40,8
+Marketing and web agencies,HIALEAH,33,11
+Marketing and web agencies,NORTH MIAMI,31,7
+Marketing and web agencies,SWEETWATER,30,6
+Marketing and web agencies,MEDLEY,27,6
+Marketing and web agencies,NORTH MIAMI BEACH,26,9
+Marketing and web agencies,SUNNY ISLES BEACH,20,6
+Marketing and web agencies,SOUTH MIAMI,20,8
+Marketing and web agencies,MIAMI GARDENS,20,6
+Marketing and web agencies,PALMETTO BAY,13,2
+Marketing and web agencies,NORTH BAY VILLAGE,10,0
+Marketing and web agencies,HIALEAH GARDENS,9,2
+Marketing and web agencies,PINECREST,8,0
+Marketing and web agencies,HOMESTEAD,8,1
+Marketing and web agencies,CUTLER BAY,6,2
+Marketing and web agencies,BAY HARBOR ISLANDS,6,0
+Marketing and web agencies,OPA-LOCKA,5,2
+Marketing and web agencies,MIAMI SPRINGS,5,0
+Medical and dental suppliers,UNINCORPORATED MIAMI-DADE,186,76
+Medical and dental suppliers,DORAL,73,17
+Medical and dental suppliers,HIALEAH,58,23
+Medical and dental suppliers,MIAMI,54,21
+Medical and dental suppliers,MEDLEY,33,13
+Medical and dental suppliers,SWEETWATER,13,5
+Medical and dental suppliers,HIALEAH GARDENS,11,7
+Medical and dental suppliers,CORAL GABLES,11,5
+Medical and dental suppliers,MIAMI LAKES,7,3
+Medical and dental suppliers,MIAMI BEACH,6,2
+Other suppliers and services,UNINCORPORATED MIAMI-DADE,35,11
+Other suppliers and services,MIAMI,26,9
+Other suppliers and services,DORAL,25,4
+Other suppliers and services,HIALEAH,11,5
+Other suppliers and services,MEDLEY,10,4
+Other suppliers and services,MIAMI BEACH,6,2
+Other suppliers and services,HIALEAH GARDENS,5,2
+Restaurants and cafes,MIAMI,5689,2531
+Restaurants and cafes,UNINCORPORATED MIAMI-DADE,5230,2260
+Restaurants and cafes,MIAMI BEACH,2274,862
+Restaurants and cafes,HIALEAH,1096,574
+Restaurants and cafes,DORAL,943,315
+Restaurants and cafes,CORAL GABLES,801,277
+Restaurants and cafes,NORTH MIAMI,448,195
+Restaurants and cafes,MIAMI GARDENS,403,181
+Restaurants and cafes,NORTH MIAMI BEACH,390,136
+Restaurants and cafes,AVENTURA,386,128
+Restaurants and cafes,MEDLEY,253,159
+Restaurants and cafes,SUNNY ISLES BEACH,236,95
+Restaurants and cafes,SWEETWATER,224,87
+Restaurants and cafes,SOUTH MIAMI,222,65
+Restaurants and cafes,HOMESTEAD,203,73
+Restaurants and cafes,CUTLER BAY,163,52
+Restaurants and cafes,PINECREST,156,42
+Restaurants and cafes,MIAMI LAKES,155,46
+Restaurants and cafes,PALMETTO BAY,141,44
+Restaurants and cafes,HIALEAH GARDENS,131,67
+Restaurants and cafes,OPA-LOCKA,115,75
+Restaurants and cafes,KEY BISCAYNE,113,39
+Restaurants and cafes,FLORIDA CITY,111,39
+Restaurants and cafes,MIAMI SPRINGS,96,40
+Restaurants and cafes,SURFSIDE,69,29
+Restaurants and cafes,NORTH BAY VILLAGE,56,25
+Restaurants and cafes,MIAMI SHORES,48,9
+Restaurants and cafes,WEST MIAMI,47,19
+Restaurants and cafes,BAY HARBOR ISLANDS,45,22
+Restaurants and cafes,BAL HARBOUR,36,6
+Restaurants and cafes,VIRGINIA GARDENS,27,9
+"Wholesale, import and export",UNINCORPORATED MIAMI-DADE,1116,315
+"Wholesale, import and export",DORAL,898,218
+"Wholesale, import and export",MEDLEY,569,153
+"Wholesale, import and export",MIAMI,386,131
+"Wholesale, import and export",HIALEAH,226,80
+"Wholesale, import and export",SWEETWATER,182,37
+"Wholesale, import and export",MIAMI GARDENS,67,20
+"Wholesale, import and export",MIAMI LAKES,40,5
+"Wholesale, import and export",NORTH MIAMI,38,12
+"Wholesale, import and export",CORAL GABLES,38,6
+"Wholesale, import and export",HIALEAH GARDENS,36,9
+"Wholesale, import and export",OPA-LOCKA,34,9
+"Wholesale, import and export",MIAMI BEACH,24,7
+"Wholesale, import and export",NORTH MIAMI BEACH,21,5
+"Wholesale, import and export",HOMESTEAD,17,5
+"Wholesale, import and export",AVENTURA,16,2
+"Wholesale, import and export",PINECREST,9,4
+"Wholesale, import and export",VIRGINIA GARDENS,7,3
+"Wholesale, import and export",PALMETTO BAY,7,4
+"Wholesale, import and export",SOUTH MIAMI,5,0
+"Wholesale, import and export",MIAMI SPRINGS,5,0

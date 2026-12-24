@@ -1,0 +1,16 @@
+step,metric,value
+places,Overture rows in,241257
+places,dropped: no niche or buyer type,154012
+places,dropped: marked closed,3405
+places,dropped: not open and confidence < 0.6,11531
+places,emails removed (shared by >5 unrelated names),12
+places,directory hosts removed (>15 unrelated names),50
+places,rows out,72309
+duplicates,rows in,72309
+duplicates,rows removed by merging,1303
+duplicates,merges by phone,1043
+duplicates,merges by website,215
+duplicates,merges by name,45
+duplicates,groups with more than one record,1267
+duplicates,rows out,71006
+chains,places flagged is_chain,6345
